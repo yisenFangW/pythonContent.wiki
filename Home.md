@@ -28,10 +28,38 @@ python中可以使用r''表示''中的字符串默认不转义
 list：内置的一种数据类型的列表，是一种有序的集合，可以随时添加和删除
 classmates = ['Michael', 'Bob', 'Tracy']
 print(classmates)       output：['Michael', 'Bob', 'Tracy']
-len()可以获得list元素的个数，也可以用索引来访问每一个位置的元素，索引是从0开始的：classmates[0],classmates[1]...，当超出索引范围时，会报IndexError错误，索引-1表示最后一个元素，依此类推可以得到倒数第2个倒数第3个
+len()可以获得list元素的个数，也可以用索引来访问每一个位置的元素，索引是从0开始的：classmates[0],classmates[1]...，当超出索引范围时，会报IndexError错误，索引-1表示最后一个元素，依此类推可以得到倒数第2个倒数第3个        删除末尾元素用pop()方法，删除指定位置元素用pop(i)，i是索引位置，追加到末尾用append(),插入到指定位置用insert()    list中元素的数据类型也是可以不同，list中的元素也可以是另一个list
 
+tuple：元组，tuple一旦初始化就不能修改
+tuple规定只有1个元素的时候，必须加上一个逗号，来消除歧义
 
+条件判断语句：(elif是else if的缩写，“：”冒号不能少)
+if <条件判断1>:
+    <执行1>
+elif <条件判断2>:
+    <执行2>
+elif <条件判断3>:
+    <执行3>
+else:
+    <执行4>
 
+python中有两种循环，一种是for...in循环，依次将list或tuple中的每个元素迭代出来
+names = ['Michael', 'Bob', 'Tracy']
+for name in names:
+    print(name)
+range(100)函数用于生成0-100的整数序列
+第二种循环用while循环，条件满足就不断循环
+
+dict:字典（键值对存储）
+如果key值不存在，dict就会报错，避免key不存在的错误，可以通过in判断key是否存在，如果在就返回true,不在就返回false。通过get()方法，如果key不存在，可以返回None，或者自己指定的value。
+d = {'Michael': 95, 'Bob': 75, 'Tracy': 85}
+print('Thomas' in d)    output:False
+print(d.get('Thomas'))   output:None
+print(d.get('Thomas', -1))     output:-1
+dict相对于list的特点：
+1.查找和插入的速度很快，不会随着key的增加而变慢；
+2.需要占用大量的内存，内存浪费多
+dict是用空间换取时间的一种方法
 
 
 
