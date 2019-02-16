@@ -61,7 +61,19 @@ dict相对于list的特点：
 2.需要占用大量的内存，内存浪费多
 dict是用空间换取时间的一种方法
 
+set：与dict类似，也是一组key的集合，但不存储value，set中key不重复。
+函数的类型检查用内置函数isinstance()实现：
+if not isinstance(x,(int,float)):
+    raise TypeError('bad operand type')
+判断x的类型是否是int和float类型，若不是则抛出错误bad operand type
 
+定义可变参数的函数，在参数之前加上一个*号，在函数内部内部，参数numbers接受到的是一个tuple。（可以接受任意个参数，包括0个参数）
+def calc(*numbers):
+    sum = 0
+    for n in numbers:
+        sum = sum + n * n
+    return sum
+也可在list和tuple前面加上一个*号，把list和tuple的元素变成可变参数传进去nums=[1,2,3] calc(*nums)   output:14
 
 
 
