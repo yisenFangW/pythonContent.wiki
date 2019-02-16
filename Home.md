@@ -1,0 +1,11 @@
+以下是在学习python时记录的一些觉得需要记录的东西
+
+print()在括号中加上字符串，就可以向屏幕上输出指定的文字，print('hello,world')
+在print中，多个字符串之间用","隔开，显示在屏幕上面就是一个空格
+print('wefang','cool')    output:wefang cool
+
+python提供了一个input()，让用户可以输入字符串并放到一个变量里
+name = input() 
+print(name)
+input:wefang
+output:wefang
