@@ -75,7 +75,13 @@ def calc(*numbers):
     return sum
 也可在list和tuple前面加上一个*号，把list和tuple的元素变成可变参数传进去nums=[1,2,3] calc(*nums)   output:14
 
-
+关键字参数：允许你传入0个或任意个含参数名的参数，这些关键字参数在函数内部自动组装为一个dict
+def person(name, age, **kw):
+    print('name:', name, 'age:', age, 'other:', kw)
+>>> extra = {'city': 'Beijing', 'job': 'Engineer'}
+>>> person('Jack', 24, **extra)
+name: Jack age: 24 other: {'city': 'Beijing', 'job': 'Engineer'}
+**extra表示把extra这个dict的所有key-value用关键字参数传入到函数的**kw参数，kw将获得一个dict,注意kw获得的dict是extra的一份拷贝，对kw的改动不会影响到函数外的extra.
 
 
 
