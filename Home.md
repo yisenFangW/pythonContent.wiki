@@ -83,7 +83,14 @@ def person(name, age, **kw):
 name: Jack age: 24 other: {'city': 'Beijing', 'job': 'Engineer'}
 **extra表示把extra这个dict的所有key-value用关键字参数传入到函数的**kw参数，kw将获得一个dict,注意kw获得的dict是extra的一份拷贝，对kw的改动不会影响到函数外的extra.
 
+切片：>>> L = ['Michael', 'Sarah', 'Tracy', 'Bob', 'Jack']
+需要取前三个元素L[0:3](表示从索引0开始，直到索引3为止，但是不包括索引3，即索引0,1,2)若第一个索引是0，还可以省略L[:3]，同理也支持倒切片L[-2:]  output:['Bob','Jack']
+>>> L = list(range(100)) >>>L[:10:2](前十个数，每两个取一个)   output:[0,2,4,6,8]    >>>L[::5](所有数，每五个取一个)
 
+dict可以用于迭代：(在dict中默认迭代的都是key值，若想迭代value，则用for value in d.values()，若想同时迭代key和value，可以用for k,v in d.items())
+>>> d = {'a': 1, 'b': 2, 'c': 3}
+>>> for key in d: 
+>>>     print(key)    output: a  b  c
 
 
 
