@@ -92,6 +92,18 @@ dict可以用于迭代：(在dict中默认迭代的都是key值，若想迭代va
 >>> for key in d: 
 >>>     print(key)    output: a  b  c
 
+凡是可用于for循环的对象都是Iterable类型，凡是可用于next()函数的对象都是Iterator类型，表示一个惰性计算的序列，集合数据类型如list、dict、str等是Iterable但不是Iterator,可以通过iter()函数获得一个Iterator对象。
+可以用isinstance()函数判断模块是否可以迭代(from collections import Iterable)
+>>> isinstance('abc', Iterable) # str是否可迭代
+True
+>>> isinstance([1,2,3], Iterable) # list是否可迭代
+True
+>>> isinstance(123, Iterable) # 整数是否可迭代
+False
+
+map(fn,L):将L的每个元素进行一下fn函数
+reduce(fn,L):将L的每个元素与上个fn函数作用结果再运行fn
+
 
 
 
