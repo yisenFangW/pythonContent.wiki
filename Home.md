@@ -104,6 +104,15 @@ False
 map(fn,L):将L的每个元素进行一下fn函数
 reduce(fn,L):将L的每个元素与上个fn函数作用结果再运行fn
 
+lambda函数：lambda函数表示匿名函数，冒号前面的x表示函数参数
+lambda函数只能有一个表达式，不用写return,返回值就是该表达式的结果
+def sum(x,y):  return x+y  等同于  lambda x, y: x+y
+
+装饰器：在代码运行期间动态增加功能的方式
+
+__slot__变量能够限制该class实例能够添加的属性
+class Student(object):
+    __slot__ = ('name', 'age') #用一个tuple来定义允许绑定的属性名称
 
 
 
