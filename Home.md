@@ -114,6 +114,12 @@ __slot__变量能够限制该class实例能够添加的属性
 class Student(object):
     __slot__ = ('name', 'age') #用一个tuple来定义允许绑定的属性名称
 
+list1 = [32,23,9,5,4,2,1,0]
+在列表中的两种拷贝方式list2 = list1[:]  list3 = list1
+当将list1进行排序时 list1.sort() 此时list1 = [0,1,2,4,5,9,23,32]  list2 = [32,23,9,5,4,2,1,0] list3 = [0,1,2,4,5,9,23,32]
+这样进行拷贝的话，等于将list1的副本重新拷贝给了list2，但是list3的话就类似于指向于list1相同的对象，因此当list1进行变化时，list3也同时变化了，但是list2不会变化
+
+
 
 
 
